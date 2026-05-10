@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reviews",
+  "info": {
+    "singularName": "review",
+    "pluralName": "reviews",
+    "displayName": "Review"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "rating": { "type": "integer", "required": true, "min": 1, "max": 5 },
+    "comment": { "type": "text" },
+    "session": { "type": "relation", "relation": "manyToOne", "target": "api::session.session" },
+    "reviewer": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" },
+    "reviewed_user": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" }
+  }
+}

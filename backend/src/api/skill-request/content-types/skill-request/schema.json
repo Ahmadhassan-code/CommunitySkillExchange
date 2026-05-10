@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "skill_requests",
+  "info": {
+    "singularName": "skill-request",
+    "pluralName": "skill-requests",
+    "displayName": "SkillRequest"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text", "required": true },
+    "category": { "type": "string", "required": true },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

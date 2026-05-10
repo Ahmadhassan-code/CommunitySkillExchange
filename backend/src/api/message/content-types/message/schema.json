@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "messages",
+  "info": {
+    "singularName": "message",
+    "pluralName": "messages",
+    "displayName": "Message"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "content": { "type": "text", "required": true },
+    "is_read": { "type": "boolean", "default": false },
+    "timestamp": { "type": "datetime" },
+    "sender": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" },
+    "receiver": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "notifications",
+  "info": {
+    "singularName": "notification",
+    "pluralName": "notifications",
+    "displayName": "Notification"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "session_proposed",
+        "session_accepted",
+        "session_rejected",
+        "session_cancelled",
+        "session_reminder",
+        "review_prompt",
+        "skill_approved",
+        "skill_rejected",
+        "new_skill_offer",
+        "new_message"
+      ],
+      "required": true
+    },
+    "message": {
+      "type": "string",
+      "required": true
+    },
+    "is_read": {
+      "type": "boolean",
+      "default": false
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

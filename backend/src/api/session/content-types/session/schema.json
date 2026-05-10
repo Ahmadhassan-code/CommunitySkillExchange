@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sessions",
+  "info": {
+    "singularName": "session",
+    "pluralName": "sessions",
+    "displayName": "Session"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "proposed_date": { "type": "datetime", "required": true },
+    "session_status": {
+      "type": "enumeration",
+      "enum": ["proposed", "confirmed", "completed", "cancelled", "reviewed"],
+      "default": "proposed"
+    },
+    "requester": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" },
+    "provider": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" },
+    "skill_offer": { "type": "relation", "relation": "manyToOne", "target": "api::skill-offer.skill-offer" }
+  }
+}

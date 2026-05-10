@@ -1,0 +1,15 @@
+{
+  "kind": "singleType",
+  "collectionName": "announcement",
+  "info": {
+    "singularName": "announcement",
+    "pluralName": "announcements",
+    "displayName": "SiteContent"
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "faq": { "type": "richtext" },
+    "about": { "type": "richtext" },
+    "policies": { "type": "richtext" }
+  }
+}

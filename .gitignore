@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+.next/
+backend/build/
+backend/.tmp/
+backend/public/uploads/
+dist/
+.DS_Store
